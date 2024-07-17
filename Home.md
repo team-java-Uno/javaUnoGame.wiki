@@ -13,7 +13,6 @@ Willkommen im Wiki für **[Projektname]**! Hier findest du alle Informationen, d
 - [Beispiele](beispiele)
 - [Beitragen](beitragen)
 - [Lizenz](lizenz)
-- [FAQ](faq)
 
 ## Installation
 
@@ -34,10 +33,6 @@ Möchtest du zum Projekt beitragen? Erfahre mehr darüber, wie du das tun kannst
 ## Lizenz
 
 Dieses Projekt ist unter der MIT-Lizenz lizenziert. Weitere Details findest du hier: [Lizenz](lizenz).
-
-## FAQ
-
-Häufig gestellte Fragen und deren Antworten findest du hier: [FAQ](faq).
 
 ---
 

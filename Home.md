@@ -1,39 +1,25 @@
-# Willkommen zu [Projektname]
-
-Willkommen im Wiki für **[Projektname]**! Hier findest du alle Informationen, die du benötigst, um das Projekt zu verstehen, zu installieren, zu nutzen und dazu beizutragen.
+Willkommen im Wiki für **[Java Uno Game]**! Hier findest du alle Informationen, die du benötigst, um das Projekt zu verstehen, zu installieren, zu nutzen etc.
 
 ## Übersicht
 
-**[Projektname]** ist ein [kurze Beschreibung des Projekts]. Es wurde entwickelt, um [Problemstellung oder Ziel des Projekts zu lösen]. Mit diesem Projekt kannst du [Hauptfunktionen des Projekts].
+**[Java Uno Game]**. Es wurde für ein Java Seminar entwickelt. Es enthält Funktionen zur Initialisierung der Spielkomponenten, Verteilung der Karten, Durchführung von Spielrunden und Anwendung von Karteneffekten. Das Spiel speichert und lädt den Spielzustand und unterstützt Spielaktionen wie das Ziehen von Karten, das Spielen von gültigen Karten und das Überprüfen der Spielerpunkte.
 
 ## Inhaltsverzeichnis
 
 - [Installation](installation)
 - [Nutzung](nutzung)
-- [Beispiele](beispiele)
-- [Beitragen](beitragen)
-- [Lizenz](lizenz)
 
 ## Installation
 
-Erfahre, wie du **[Projektname]** auf deinem lokalen Rechner installieren kannst: [Installation](installation).
+How to install and run: [Installation](installation).
 
 ## Nutzung
 
 Hier findest du eine detaillierte Anleitung zur Nutzung des Projekts: [Nutzung](nutzung).
 
-## Beispiele
-
-Sieh dir einige Beispiele an, wie du **[Projektname]** verwenden kannst: [Beispiele](beispiele).
-
-## Beitragen
-
-Möchtest du zum Projekt beitragen? Erfahre mehr darüber, wie du das tun kannst: [Beitragen](beitragen).
 
 ## Lizenz
 
-Dieses Projekt ist unter der MIT-Lizenz lizenziert. Weitere Details findest du hier: [Lizenz](lizenz).
+Dieses Projekt ist unter der MIT-Lizenz lizenziert..
 
 ---
-
-Danke, dass du dich für **[Projektname]** interessierst! Wenn du Fragen oder Vorschläge hast, zögere nicht, uns zu kontaktieren.

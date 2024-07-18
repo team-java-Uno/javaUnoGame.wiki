@@ -1,5 +1,3 @@
-# Übersicht
-
 **[Java Uno Game]**. Es wurde für ein Java Seminar entwickelt. Es enthält Funktionen zur Initialisierung der Spielkomponenten, Verteilung der Karten, Durchführung von Spielrunden und Anwendung von Karteneffekten. Das Spiel speichert und lädt den Spielzustand und unterstützt Spielaktionen wie das Ziehen von Karten, das Spielen von gültigen Karten und das Überprüfen der Spielerpunkte.
 
 ## Inhaltsverzeichnis

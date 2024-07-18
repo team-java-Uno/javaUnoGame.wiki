@@ -37,6 +37,8 @@
 Diese Anleitung sollte es jedem ermöglichen, das Projekt herunterzuladen, zu kompilieren und das UNO-Spiel auf ihrer lokalen Maschine auszuführen.
 ```
 
+***
+
 # ENGLISCH
 
 ### Guide to Setup and Run the UNO Game

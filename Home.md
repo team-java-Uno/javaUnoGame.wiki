@@ -1,4 +1,4 @@
-#German
+# German
 ### Anleitung zum Setup und Ausführen des UNO-Spiels
 
 1. **Repository klonen:**
@@ -33,7 +33,7 @@
    Um das Spiel zu beenden, schließe einfach das Konsolenfenster oder drücke "Strg + C" in der Konsole.
 
 ---
-#Englisch
+# Englisch
 ### Guide to Setup and Run the UNO Game
 
 1. **Clone the repository:**

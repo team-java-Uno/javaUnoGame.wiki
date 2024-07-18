@@ -1,6 +1,6 @@
 # SEPE Uno Game - Usage
 
-## German:
+# German:
 
 Die Nutzung des **SEPE Uno Game** erfordert ein grundlegendes Verständnis der Klassen und ihrer Funktionen, die eng miteinander verknüpft sind, um das Spiel zu steuern und zu verwalten.
 

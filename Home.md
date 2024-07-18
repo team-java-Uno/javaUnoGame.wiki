@@ -30,6 +30,9 @@ To set up the game, please follow the instructions in [Installation](installatio
 
 To understand the basics of the code structure redirect to: [Usage](usage).
 
+## Rules
+
+You can read the given rules here: [Rules](rules)
 ---
 
 Under MIT-License

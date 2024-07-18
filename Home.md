@@ -32,4 +32,8 @@ To understand the basics of the code structure redirect to: [Usage](usage).
 
 ---
 
+# Rules
+
+
+
 Under MIT-License

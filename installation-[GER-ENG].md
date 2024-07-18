@@ -1,12 +1,12 @@
 # German
-
 ### Anleitung zum Setup und Ausführen des UNO-Spiels
 
 1. **Repository klonen:**
    Öffne die Konsole und führe den folgenden Befehl aus, um das Repository zu klonen:
+   Repo link:[is here](https://github.com/team-java-Uno/javaUnoGame.git)
    ```bash
-   git clone <URL-des-Repositories>
-   cd <Verzeichnisname>
+   git clone https://github.com/team-java-Uno/javaUnoGame.git 
+   cd javaUnoGame
    ```
 
 2. **Interpreter auswählen:**
@@ -20,7 +20,7 @@
    ```
 
 4. **Spiel starten:**
-   - Wenn das Spiel läuft, wirst du nach dem Laden des letzten Spiels gefragt. 
+   - Wenn das Spiel läuft, wirst du nach dem Laden des letzten Spiels gefragt.
    - Gib "yes" ein, um das letzte gespeicherte Spiel zu laden, oder "no", um ein neues Spiel zu starten.
 
 5. **Spielen:**
@@ -33,21 +33,16 @@
 7. **Beenden:**
    Um das Spiel zu beenden, schließe einfach das Konsolenfenster oder drücke "Strg + C" in der Konsole.
 
-```
-Diese Anleitung sollte es jedem ermöglichen, das Projekt herunterzuladen, zu kompilieren und das UNO-Spiel auf ihrer lokalen Maschine auszuführen.
-```
-
-***
-
-# ENGLISCH
-
+---
+# Englisch
 ### Guide to Setup and Run the UNO Game
 
 1. **Clone the repository:**
    Open your terminal and execute the following command to clone the repository:
+   Repo link:[is here](https://github.com/team-java-Uno/javaUnoGame.git)
    ```bash
-   git clone <repository-url>
-   cd <directory-name>
+   git clone https://github.com/team-java-Uno/javaUnoGame.git 
+   cd javaUnoGame
    ```
 
 2. **Choose your interpreter:**
@@ -73,7 +68,3 @@ Diese Anleitung sollte es jedem ermöglichen, das Projekt herunterzuladen, zu ko
 
 7. **Exiting the game:**
    To exit the game, simply close the console window or press "Ctrl + C" in the terminal.
-
-```
-
-This guide provides clear steps for anyone to download, compile, and run the UNO game project on their local machine.

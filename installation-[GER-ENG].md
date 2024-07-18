@@ -34,8 +34,8 @@
    Um das Spiel zu beenden, schließe einfach das Konsolenfenster oder drücke "Strg + C" in der Konsole.
 
 ```
-
 Diese Anleitung sollte es jedem ermöglichen, das Projekt herunterzuladen, zu kompilieren und das UNO-Spiel auf ihrer lokalen Maschine auszuführen.
+```
 
 # ENGLISCH
 

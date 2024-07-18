@@ -3,9 +3,10 @@
 
 1. **Repository klonen:**
    Öffne die Konsole und führe den folgenden Befehl aus, um das Repository zu klonen:
+   Repo link:[is here](https://github.com/team-java-Uno/javaUnoGame.git)
    ```bash
-   git clone <https://github.com/team-java-Uno/javaUnoGame.git>
-   cd <javaUnoGame>
+   git clone https://github.com/team-java-Uno/javaUnoGame.git 
+   cd javaUnoGame
    ```
 
 2. **Interpreter auswählen:**
@@ -38,9 +39,10 @@
 
 1. **Clone the repository:**
    Open your terminal and execute the following command to clone the repository:
+   Repo link:[is here](https://github.com/team-java-Uno/javaUnoGame.git)
    ```bash
-   git clone <https://github.com/team-java-Uno/javaUnoGame.git>
-   cd <javaUnoGame>
+   git clone https://github.com/team-java-Uno/javaUnoGame.git 
+   cd javaUnoGame
    ```
 
 2. **Choose your interpreter:**

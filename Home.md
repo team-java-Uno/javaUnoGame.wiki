@@ -3,7 +3,7 @@
 ## Inhaltsverzeichnis
 
 - [Installation](installation)
-- [Nutzung](nutzung)
+- [Usage](usage)
 
 ## Installation
 

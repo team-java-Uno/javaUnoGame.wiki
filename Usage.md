@@ -38,7 +38,7 @@ Die Nutzung des **SEPE Uno Game** erfordert ein grundlegendes Verständnis der K
 
 ---
 
-## English:
+# English:
 
 Using **SEPE Uno Game** requires a fundamental understanding of the classes and their functions, which are closely interconnected to control and manage the game.
 
